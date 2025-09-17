@@ -1,0 +1,2 @@
+# ChatServer
+一个基于muduo库开发的集群聊天服务器，可用NGINX的负载均衡和Redis的消息队列
