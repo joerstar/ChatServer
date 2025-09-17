@@ -1,0 +1,10 @@
+/home/joer/ChatServer/bin/CMakeFiles/edit_cache.dir
+/home/joer/ChatServer/bin/CMakeFiles/rebuild_cache.dir
+/home/joer/ChatServer/bin/src/CMakeFiles/edit_cache.dir
+/home/joer/ChatServer/bin/src/CMakeFiles/rebuild_cache.dir
+/home/joer/ChatServer/bin/src/server/CMakeFiles/ChatServer.dir
+/home/joer/ChatServer/bin/src/server/CMakeFiles/edit_cache.dir
+/home/joer/ChatServer/bin/src/server/CMakeFiles/rebuild_cache.dir
+/home/joer/ChatServer/bin/src/client/CMakeFiles/ChatClient.dir
+/home/joer/ChatServer/bin/src/client/CMakeFiles/edit_cache.dir
+/home/joer/ChatServer/bin/src/client/CMakeFiles/rebuild_cache.dir
